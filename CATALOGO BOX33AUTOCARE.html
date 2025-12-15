@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BOX33 — Catálogo de Serviços e Produtos</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#0B0B0D;--panel:#111317;--line:#1F2428;--green:#39FF14;--text:#F2F4F7;--sub:#E6E8EB}
+  *{box-sizing:border-box} html,body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+  body{-webkit-font-smoothing:antialiased;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  a{color:var(--green);text-decoration:none}
+  header{position:sticky;top:0;background:rgba(11,11,13,.85);backdrop-filter:saturate(140%) blur(8px);border-bottom:1px solid var(--line);z-index:50}
+  .wrap{max-width:1100px;margin:0 auto;padding:20px}
+  .row{display:flex;gap:20px;flex-wrap:wrap}
+  .logo{height:50px}
+  nav a{margin:0 10px;font-weight:600}
+  .hero{padding:36px 0 10px 0;display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+  .hero h1{font-family:Montserrat,Inter,sans-serif;font-size:34px;line-height:1.1;margin:0}
+  .lead{color:var(--sub);font-size:18px;margin:6px 0 14px}
+  .cta{display:inline-block;background:var(--green);color:#07110A;padding:12px 18px;border-radius:10px;font-weight:800;letter-spacing:.2px}
+  .pill{display:inline-block;border:1px solid var(--green);color:var(--green);padding:3px 10px;border-radius:999px;font-size:12px;font-weight:700;margin-right:8px}
+  section{padding:26px 0}
+  h2{font-family:Montserrat,Inter,sans-serif;font-size:26px;margin:0 0 14px 0}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px}
+  .card h3{margin:0 0 6px 0;font-family:Montserrat,Inter,sans-serif}
+  .muted{color:var(--sub)}
+  ul{margin:10px 0 0 18px} li{margin:6px 0}
+  .hr{height:1px;background:var(--line);margin:16px 0}
+  .kpi{color:var(--green);font-weight:800}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .faq summary{cursor:pointer;font-weight:600} .faq details{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px;margin:8px 0}
+  footer{border-top:1px solid var(--line);padding:18px 0;color:#9AA1A8}
+  .actions{position:fixed;right:18px;bottom:18px;display:flex;gap:10px;z-index:60}
+  @media print {.actions, header{display:none} section{padding:10px 0}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap row" style="align-items:center;justify-content:space-between">
+    <div class="row" style="align-items:center;gap:12px">
+      <img src="logo.png" class="logo" alt="BOX33">
+      <div>
+        <strong>BOX33</strong><br>
+        <span class="muted" style="font-size:12px">Estética Automotiva e Acessórios</span>
+      </div>
+    </div>
+    <nav>
+      <a href="#servicos">Serviços</a>
+      <a href="#produtos">Produtos</a>
+      <a href="#faq">Dúvidas</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <div>
+      <div class="pill">Check-up grátis em 2 minutos</div>
+      <h1>Seu carro impecável no tempo do abastecimento</h1>
+      <p class="lead">Lavagens rápidas, itens essenciais e kits de iluminação LED — com instalação na hora.</p>
+      <div class="row" style="gap:10px">
+        <a class="cta" id="ctaWhats" href="https://wa.me/5524998578293?text=Ol%C3%A1%20BOX33!%20Quero%20agendar%20um%20servi%C3%A7o%2Ftirar%20d%C3%BAvidas.">Falar no WhatsApp</a>
+        <a class="pill" href="https://instagram.com/box33autocare" target="_blank">@box33autocare</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="servicos">
+    <h2>Serviços</h2>
+    <div class="cards">
+      <article class="card">
+        <h3>Plus</h3>
+        <p class="muted">Lavagem externa + secagem + pretinho.</p>
+        <ul>
+          <li>Entrega rápida: 15–20 min</li>
+          <li>Brilho e proteção básicos</li>
+          <li>Ótimo para manter o carro em dia</li>
+        </ul>
+        <div class="hr"></div>
+        <a class="cta" href="https://wa.me/5524998578293?text=Quero%20agendar%20a%20Lavagem%20Plus%20no%20BOX33.">Agendar no Whats</a>
+      </article>
+
+      <article class="card">
+        <h3>Premium</h3>
+        <p class="muted">Externa + aspiração + detalhamento leve.</p>
+        <ul>
+          <li>Tempo médio: 35–45 min</li>
+          <li class="kpi">Calibragem de pneus inclusa</li>
+          <li>Interior renovado e sem poeira</li>
+        </ul>
+        <div class="hr"></div>
+        <a class="cta" href="https://wa.me/5524998578293?text=Quero%20agendar%20a%20Lavagem%20Premium%20com%20calibragem%20de%20pneus.">Agendar no Whats</a>
+      </article>
+
+      <article class="card">
+        <h3>Pro</h3>
+        <p class="muted">Externa + interna completa + cera + habitáculo/cofre.</p>
+        <ul>
+          <li>Tempo médio: 90–120 min</li>
+          <li class="kpi">Calibragem de pneus inclusa</li>
+          <li>Acabamento superior e proteção</li>
+        </ul>
+        <div class="hr"></div>
+        <a class="cta" href="https://wa.me/5524998578293?text=Quero%20agendar%20a%20Lavagem%20Pro%20no%20BOX33.">Agendar no Whats</a>
+      </article>
+    </div>
+  </section>
+
+  <section id="produtos">
+    <h2>Produtos com instalação na hora</h2>
+
+    <div class="cards">
+      <article class="card">
+        <h3>Palhetas para para-brisa</h3>
+        <p class="muted">Visibilidade é segurança. Palhetas novas evitam riscos no vidro e melhoram a visão na chuva. Troca em 2–3 minutos.</p>
+        <ul>
+          <li>Modelos convencionais e aero</li>
+          <li>Teste rápido antes de fechar</li>
+          <li>Instalação sem custo</li>
+        </ul>
+        <a class="cta" href="https://wa.me/5524998578293?text=Tenho%20interesse%20em%20palhetas.%20Podem%20ver%20o%20modelo%20do%20meu%20carro%3F">Ver meu modelo</a>
+      </article>
+
+      <article class="card">
+        <h3>Calhas de chuva</h3>
+        <p class="muted">Conforto no dia a dia: dirija com os vidros entreabertos sem respingos e menos embaçamento. Visual discreto que valoriza o carro.</p>
+        <ul>
+          <li>Aplicação sob medida</li>
+          <li>Adesivo automotivo de alta fixação</li>
+          <li>Instalação limpa e rápida</li>
+        </ul>
+        <a class="cta" href="https://wa.me/5524998578293?text=Quero%20calhas%20de%20chuva%20para%20meu%20carro.">Reservar instalação</a>
+      </article>
+
+      <article class="card">
+        <h3>Tapetes automotivos</h3>
+        <p class="muted">Higiene e conservação do interior. Tapetes de borracha ou carpete evitam mau cheiro e facilitam a limpeza.</p>
+        <ul>
+          <li>Conjuntos específicos por modelo</li>
+          <li>Base antiderrapante</li>
+          <li>Fácil remoção e lavagem</li>
+        </ul>
+        <a class="cta" href="https://wa.me/5524998578293?text=Quero%20tapetes%20automotivos.">Quero esse</a>
+      </article>
+
+      <article class="card">
+        <h3>Capas cromadas para parafusos de roda</h3>
+        <p class="muted">Acabamento que faz diferença nas fotos e no dia a dia. Protege contra oxidação com baixo investimento.</p>
+        <ul>
+          <li>Vários diâmetros e kits completos</li>
+          <li>Instalação em minutos</li>
+        </ul>
+        <a class="cta" href="https://wa.me/5524998578293?text=Procuro%20capas%20cromadas%20para%20parafusos%20de%20roda.">Conferir kit</a>
+      </article>
+
+      <article class="card">
+        <h3>Lâmpadas LED — diversos modelos</h3>
+        <p class="muted">Mais luz e baixo consumo. LEDs modernos trazem cor mais branca e melhor visibilidade. Verifique a regulamentação local e as especificações do seu veículo.</p>
+        <ul>
+          <li>Farol baixo/alto, milha, luz de placa e interior</li>
+          <li>Canbus, cores e potências variadas</li>
+          <li>Instalação e teste na hora</li>
+        </ul>
+        <a class="cta" href="https://wa.me/5524998578293?text=Quero%20l%C3%A2mpadas%20LED%20para%20meu%20carro.">Ver compatibilidade</a>
+      </article>
+
+      <article class="card">
+        <h3>Kit Full LED — conversão completa</h3>
+        <p class="muted">Seu carro atualizado em uma visita: convertemos iluminação halógena para LED nas posições permitidas e compatíveis. Informamos opções, ganhe em visual e eficiência.</p>
+        <ul>
+          <li>Checklist e orientação de compatibilidade</li>
+          <li>Aplicação técnica e organizada</li>
+          <li>Garantia de funcionamento</li>
+        </ul>
+        <a class="cta" href="https://wa.me/5524998578293?text=Quero%20um%20or%C3%A7amento%20para%20Kit%20Full%20LED.">Pedir orçamento</a>
+      </article>
+    </div>
+  </section>
+
+  <section id="faq">
+    <h2>Dúvidas frequentes</h2>
+    <div class="grid2">
+      <div>
+        <details class="faq"><summary>Quanto tempo leva cada lavagem?</summary><p class="muted">Plus 15–20 min • Premium 35–45 min • Pro 90–120 min (pode variar pelo porte e estado do veículo).</p></details>
+        <details class="faq"><summary>Calibragem de pneus está incluída?</summary><p class="muted">Sim, incluída a partir da lavagem Premium e também no plano Pro.</p></details>
+        <details class="faq"><summary>Tem garantia?</summary><p class="muted">Sim. Retoque em até 7 dias para lavagens e garantia de funcionamento nos itens instalados.</p></details>
+      </div>
+      <div>
+        <details class="faq"><summary>Formas de pagamento</summary><p class="muted">Cartão, débito e Pix. Emitimos recibo.</p></details>
+        <details class="faq"><summary>LEDs são permitidos?</summary><p class="muted">Seguimos as especificações do veículo e a regulamentação vigente. Indicamos soluções compatíveis e orientamos o cliente antes da instalação.</p></details>
+        <details class="faq"><summary>Posso agendar pelo WhatsApp?</summary><p class="muted">Claro! Clique no botão e diga o serviço/produto e o melhor horário pra você.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato">
+    <h2>Contato</h2>
+    <div class="cards">
+      <div class="card">
+        <strong>WhatsApp</strong><br>
+        <a href="https://wa.me/5524998578293">Abrir conversa</a>
+        <div class="hr"></div>
+        <strong>Instagram</strong><br>
+        <a href="https://instagram.com/box33autocare" target="_blank">@box33autocare</a>
+        <div class="hr"></div>
+        <strong>Local</strong><br>
+        <span class="muted">Posto Petrobras — Av. Condessa do Rio Novo, 1051, Centro, Três Rios – RJ</span>
+        <div class="hr"></div>
+        <span class="muted">Seg–Sex 8h–19h • Sáb 8h–20h • Dom agendado</span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="actions">
+  <a class="cta" href="javascript:window.print()">Baixar PDF</a>
+  <a class="cta" id="ctaTopo" href="https://wa.me/5524998578293?text=Ol%C3%A1%20BOX33!%20Vi%20o%20cat%C3%A1logo%20e%20quero%20um%20or%C3%A7amento.">WhatsApp</a>
+</div>
+
+<footer>
+  <div class="wrap">BOX33 Estética Automotiva e Acessórios — © <span id="ano"></span>. Conveniência, qualidade e instalação na hora.</div>
+</footer>
+
+<script>
+  document.getElementById('ano').textContent = new Date().getFullYear();
+  // Opcional: preencher número do WhatsApp uma vez e replicar nos botões
+  const numero = '5524998578293'; // ex.: 5524999999999 (com DDI 55)
+  const links = document.querySelectorAll('a[href*="SEU_NUMERO_WHATSAPP"]');
+  links.forEach(a => a.href = a.href.replace('SEU_NUMERO_WHATSAPP', numero));
+
+  // Substituindo o placeholder do Instagram no script
+  const instagramLinks = document.querySelectorAll('a[href*="seuinstagram"]');
+  instagramLinks.forEach(a => a.href = a.href.replace('seuinstagram', 'box33autocare'));
+</script>
+</body>
+</html>
